@@ -1,0 +1,9 @@
+services:
+  sri-property-management-static:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: sri-property-management-static:latest
+    ports:
+      - "3000:80"
+    restart: unless-stopped
